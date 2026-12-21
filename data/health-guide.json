@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "version": "2026.12.1",
+  "asOf": "2026-12-21",
+  "fictional": false,
+  "passages": [
+    {
+      "id": "HG-ACTIVE-01",
+      "title": {
+        "en": "How much exercise adults need",
+        "zh-HK": "成年人需要幾多運動"
+      },
+      "text": {
+        "en": "Adults should do 150 to 300 minutes of moderate activity a week, such as brisk walking. Add muscle-strengthening exercise on 2 or more days. Some activity is always better than none.",
+        "zh-HK": "成年人每星期應進行 150 至 300 分鐘中等強度運動，例如急步行，並在 2 日或以上進行強化肌肉的運動。做少少都好過唔做。"
+      },
+      "sourceUrl": "https://www.who.int/europe/news-room/fact-sheets/detail/physical-activity"
+    },
+    {
+      "id": "HG-BP-01",
+      "title": {
+        "en": "Blood pressure: how often to check",
+        "zh-HK": "血壓：幾耐要量度一次"
+      },
+      "text": {
+        "en": "Healthy adults should check their blood pressure at least once every 2 years. Many people with high blood pressure have no symptoms. A reading that stays at 140/90 mmHg or above needs a doctor.",
+        "zh-HK": "健康成年人應最少每 2 年量度一次血壓。很多高血壓患者都沒有症狀。如果讀數持續達到 140/90 mmHg 或以上，應該求醫。"
+      },
+      "sourceUrl": "https://www.info.gov.hk/gia/general/202505/17/P2025051600493.htm"
+    },
+    {
+      "id": "HG-FLU-01",
+      "title": {
+        "en": "Why the flu vaccine is needed every year",
+        "zh-HK": "點解每年都要打流感針"
+      },
+      "text": {
+        "en": "Protection from the flu vaccine starts to fade after about 9 months, so it is recommended every year. Everyone aged 6 months or above should have it, unless a doctor has told them not to.",
+        "zh-HK": "流感疫苗的保護力約 9 個月後開始減弱，所以建議每年接種。除有已知禁忌症的人士外，所有 6 個月或以上人士都應接種。"
+      },
+      "sourceUrl": "https://www.info.gov.hk/gia/general/202610/29/P2026102900584.htm"
+    },
+    {
+      "id": "HG-SALT-01",
+      "title": {
+        "en": "How much salt is healthy",
+        "zh-HK": "每日可以食幾多鹽"
+      },
+      "text": {
+        "en": "Healthy adults should eat less than 5 grams of salt a day. That is about one level teaspoon. Eating more salt raises the risk of high blood pressure.",
+        "zh-HK": "健康成年人每日應攝取少於 5 克鹽，大約是一平茶匙。攝取鹽分愈多，患高血壓的風險愈高。"
+      },
+      "sourceUrl": "https://www.info.gov.hk/gia/general/202305/17/P2023051500573.htm"
+    },
+    {
+      "id": "HG-MIND-01",
+      "title": {
+        "en": "Support for stress and mental health",
+        "zh-HK": "壓力及精神健康支援"
+      },
+      "text": {
+        "en": "The 18111 Mental Health Support Hotline is open 24 hours a day. It is run for the Government and supports 12 languages. You can call for yourself or because you are worried about someone.",
+        "zh-HK": "「18111 精神健康支援熱線」24 小時服務，由政府資助，支援 12 種語言。無論是為自己，或者擔心身邊的人，都可以致電。"
+      },
+      "sourceUrl": "https://www.info.gov.hk/gia/general/202511/04/P2025110400499.htm"
+    }
+  ]
+}

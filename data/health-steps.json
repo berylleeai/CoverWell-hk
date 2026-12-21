@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 2,
+  "version": "2026.12.3",
+  "asOf": "2026-12-21",
+  "fictional": false,
+  "steps": [
+    {
+      "id": "flu",
+      "title": {
+        "en": "Get this season's flu vaccine",
+        "zh-HK": "接種今季流感疫苗"
+      },
+      "why": {
+        "en": "The Department of Health recommends it every year for everyone aged 6 months or above, unless a doctor has told you not to.",
+        "zh-HK": "衞生署建議所有 6 個月或以上人士每年接種，除非有已知禁忌症。"
+      },
+      "minAge": 0,
+      "maxAge": null,
+      "benefitId": "flu_vaccine",
+      "onlyWithPolicy": false,
+      "conditions": {
+        "en": [],
+        "zh-HK": []
+      },
+      "keywords": [
+        "flu",
+        "vaccine",
+        "vaccination",
+        "jab",
+        "流感",
+        "疫苗"
+      ],
+      "newsKeywords": [
+        "influenza",
+        "flu",
+        "流感"
+      ],
+      "dueAgain": "flu_season",
+      "sourceUrl": "https://www.info.gov.hk/gia/general/202610/29/P2026102900584.htm"
+    },
+    {
+      "id": "blood_pressure",
+      "title": {
+        "en": "Check your blood pressure",
+        "zh-HK": "量度血壓"
+      },
+      "why": {
+        "en": "High blood pressure often has no symptoms. Healthy adults should check at least once every two years.",
+        "zh-HK": "高血壓通常沒有症狀。健康成年人應最少每兩年量度一次。"
+      },
+      "minAge": 18,
+      "maxAge": null,
+      "benefitId": null,
+      "onlyWithPolicy": false,
+      "conditions": {
+        "en": [],
+        "zh-HK": []
+      },
+      "keywords": [
+        "blood pressure",
+        "血壓"
+      ],
+      "newsKeywords": [
+        "blood pressure",
+        "hypertension",
+        "血壓"
+      ],
+      "dueAgain": 24,
+      "sourceUrl": "https://www.info.gov.hk/gia/general/202505/17/P2025051600493.htm"
+    },
+    {
+      "id": "checkup",
+      "title": {
+        "en": "Book your annual health check",
+        "zh-HK": "預約年度身體檢查"
+      },
+      "why": {
+        "en": "It is a chance to ask a doctor about your risks before you feel unwell.",
+        "zh-HK": "你可以趁未有不適時，向醫生了解自己的健康風險。"
+      },
+      "minAge": 18,
+      "maxAge": null,
+      "benefitId": "health_check",
+      "onlyWithPolicy": true,
+      "conditions": {
+        "en": [],
+        "zh-HK": []
+      },
+      "keywords": [
+        "checkup",
+        "check-up",
+        "check up",
+        "health check",
+        "physical",
+        "體檢",
+        "身體檢查",
+        "驗身"
+      ],
+      "newsKeywords": [],
+      "dueAgain": 12,
+      "sourceUrl": null
+    },
+    {
+      "id": "cdcc",
+      "title": {
+        "en": "Get screened for diabetes, high blood pressure and high blood lipids",
+        "zh-HK": "篩查糖尿病、高血壓及高血脂"
+      },
+      "why": {
+        "en": "The Chronic Disease Co-Care Scheme pays part of the cost and pairs you with a family doctor.",
+        "zh-HK": "「慢性疾病共同治理計劃」資助部分費用，並為你配對家庭醫生。"
+      },
+      "minAge": 45,
+      "maxAge": null,
+      "benefitId": null,
+      "onlyWithPolicy": false,
+      "conditions": {
+        "en": [
+          "Hong Kong resident aged 45 or above",
+          "No known history of diabetes or hypertension",
+          "Registered with a District Health Centre and agreed to share eHealth data"
+        ],
+        "zh-HK": [
+          "年滿四十五歲嘅香港居民",
+          "冇已知糖尿病或高血壓病史",
+          "已登記地區康健中心並同意互通醫健通資料"
+        ]
+      },
+      "keywords": [
+        "cdcc",
+        "diabetes",
+        "chronic disease",
+        "three highs",
+        "糖尿病",
+        "慢性疾病",
+        "三高"
+      ],
+      "newsKeywords": [
+        "chronic disease co-care",
+        "diabetes",
+        "慢性疾病共同治理",
+        "糖尿病"
+      ],
+      "dueAgain": null,
+      "sourceUrl": "https://www.primaryhealthcare.gov.hk/cdcc/en/index.html"
+    },
+    {
+      "id": "bowel",
+      "title": {
+        "en": "Do the bowel cancer screening test",
+        "zh-HK": "進行大腸癌篩查"
+      },
+      "why": {
+        "en": "A simple stool test at home can find early signs. The Government pays most of the cost.",
+        "zh-HK": "在家進行簡單的大便測試，可以及早發現問題。政府資助大部分費用。"
+      },
+      "minAge": 50,
+      "maxAge": 75,
+      "benefitId": null,
+      "onlyWithPolicy": false,
+      "conditions": {
+        "en": [
+          "Hong Kong resident aged 50 to 75 with no symptoms",
+          "Enrolled in eHealth (eHRSS)"
+        ],
+        "zh-HK": [
+          "五十至七十五歲無症狀嘅香港居民",
+          "已登記醫健通"
+        ]
+      },
+      "keywords": [
+        "bowel",
+        "colorectal",
+        "stool",
+        "大腸",
+        "大便"
+      ],
+      "newsKeywords": [
+        "colorectal",
+        "大腸癌"
+      ],
+      "dueAgain": 24,
+      "sourceUrl": "https://www.colonscreen.gov.hk/en/index.html"
+    },
+    {
+      "id": "dental",
+      "title": {
+        "en": "Have your teeth cleaned",
+        "zh-HK": "洗牙"
+      },
+      "why": {
+        "en": "The dentist can spot problems early, before they hurt.",
+        "zh-HK": "牙醫可以及早發現問題，唔使等到痛先處理。"
+      },
+      "minAge": 0,
+      "maxAge": null,
+      "benefitId": "dental",
+      "onlyWithPolicy": true,
+      "conditions": {
+        "en": [],
+        "zh-HK": []
+      },
+      "keywords": [
+        "dental",
+        "teeth",
+        "dentist",
+        "scaling",
+        "洗牙",
+        "牙醫",
+        "牙齒"
+      ],
+      "newsKeywords": [
+        "oral health",
+        "dental",
+        "口腔健康",
+        "牙科"
+      ],
+      "dueAgain": 12,
+      "sourceUrl": null
+    },
+    {
+      "id": "vouchers",
+      "title": {
+        "en": "Use your Elderly Health Care Vouchers",
+        "zh-HK": "使用長者醫療券"
+      },
+      "why": {
+        "en": "Annual HK$2,000 voucher for Hong Kong residents aged 65+ (accumulation limit HK$8,000) usable at participating primary care providers.",
+        "zh-HK": "年滿六十五歲香港居民每年獲發 HK$2,000 醫療券（累積上限 HK$8,000），可用於參與計劃嘅基層醫療服務。"
+      },
+      "minAge": 65,
+      "maxAge": null,
+      "benefitId": null,
+      "onlyWithPolicy": false,
+      "conditions": {
+        "en": [
+          "Valid Hong Kong Identity Card or Certificate of Exemption",
+          "Participating service provider accepts vouchers"
+        ],
+        "zh-HK": [
+          "持有有效香港身份證或豁免登記證明書",
+          "確認服務提供者參與醫療券計劃"
+        ]
+      },
+      "keywords": [
+        "voucher",
+        "vouchers",
+        "醫療券"
+      ],
+      "newsKeywords": [
+        "health care voucher",
+        "醫療券"
+      ],
+      "dueAgain": 12,
+      "sourceUrl": "https://www.hcv.gov.hk/en/hcvs/service_area.html"
+    },
+    {
+      "id": "dhc",
+      "title": {
+        "en": "Join your District Health Centre",
+        "zh-HK": "登記成為地區康健中心會員"
+      },
+      "why": {
+        "en": "It offers health checks, classes and advice close to home, and helps you to join other schemes.",
+        "zh-HK": "在社區內提供健康評估、課程及建議，並協助你參加其他計劃。"
+      },
+      "minAge": 0,
+      "maxAge": null,
+      "benefitId": null,
+      "onlyWithPolicy": false,
+      "conditions": {
+        "en": [
+          "Hong Kong resident (living or working in the district)",
+          "eHealth enrolment recommended for scheme referrals"
+        ],
+        "zh-HK": [
+          "於相關地區居住或工作嘅香港居民",
+          "建議先登記醫健通以配合轉介"
+        ]
+      },
+      "keywords": [
+        "district health",
+        "dhc",
+        "地區康健"
+      ],
+      "newsKeywords": [
+        "district health centre",
+        "地區康健中心"
+      ],
+      "dueAgain": null,
+      "sourceUrl": "https://www.dhc.gov.hk/en/index.html"
+    }
+  ]
+}

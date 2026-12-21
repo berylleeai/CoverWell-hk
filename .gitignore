@@ -1,0 +1,16 @@
+# Secrets and local environment. Only .env.example is tracked.
+.env*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+.next/
+out/
+coverage/
+tsconfig.tsbuildinfo
+next-env.d.ts
+
+# OS and editor noise, and build artefacts
+.DS_Store
+.vscode/
+*.zip

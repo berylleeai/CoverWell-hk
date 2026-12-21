@@ -1,0 +1,42 @@
+{
+  "name": "coverwell-hk",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "CoverWell HK: a preventive health companion that answers from your own medical policy",
+  "engines": {
+    "node": ">=22.9.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest run --config config/vitest.config.mts",
+    "lint": "eslint --config config/eslint.config.mjs .",
+    "typecheck": "tsc --noEmit",
+    "eval": "vitest run --config config/vitest.config.mts tests/eval.test.ts",
+    "eval:llm": "EVAL_USE_LLM=1 node --env-file-if-exists=.env --env-file-if-exists=.env.local node_modules/vitest/vitest.mjs run --config config/vitest.config.mts tests/eval.test.ts",
+    "check": "npm run lint && npm run typecheck && npm test && npm run build"
+  },
+  "dependencies": {
+    "@carbon/icons-react": "11.94.0",
+    "@carbon/react": "1.123.0",
+    "@ibm/plex-sans": "2.0.0",
+    "@ibm/plex-sans-condensed": "3.0.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sass": "1.109.0",
+    "unpdf": "3.1.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "eslint": "10.17.0",
+    "eslint-config-next": "16.5.3",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  }
+}
